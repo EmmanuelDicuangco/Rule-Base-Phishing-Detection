@@ -1,5 +1,3 @@
-"""Run with: python phishing_lab.py development   or   python phishing_lab.py test"""
-
 import json
 import sys
 from pathlib import Path
