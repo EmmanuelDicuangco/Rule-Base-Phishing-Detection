@@ -1,0 +1,416 @@
+[
+  {
+    "id": "T01",
+    "sender": "help@campus.invalid",
+    "subject": "Room reservation",
+    "body": "The reservation confirmation is attached.",
+    "links": [],
+    "attachments": [
+      "booking.pdf"
+    ],
+    "expected": "legitimate",
+    "scenario_context": "Requested booking from the campus facilities team."
+  },
+  {
+    "id": "T02",
+    "sender": "notice@profile-queue.invalid",
+    "subject": "Profile check",
+    "body": "Exercise fragment: confirm your password.",
+    "links": [
+      "https://profile-queue.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Impostor seeking credentials."
+  },
+  {
+    "id": "T03",
+    "sender": "curator@library.invalid",
+    "subject": "Archive requested",
+    "body": "The scanned bundle is attached.",
+    "links": [],
+    "attachments": [
+      "maps.zip"
+    ],
+    "expected": "legitimate",
+    "scenario_context": "The librarian sent the bundle after a request."
+  },
+  {
+    "id": "T04",
+    "sender": "desk@campus.invalid",
+    "subject": "Alumni profile update",
+    "body": "Exercise fragment: provide your date of birth.",
+    "links": [
+      "https://alumni-intake.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Compromised mock mailbox referring users to an unauthorised information form."
+  },
+  {
+    "id": "T05",
+    "sender": "contact@external-media.invalid",
+    "subject": "Guest seminar",
+    "body": "We are writing to confirm your guest slot.",
+    "links": [],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Genuine message from an external guest."
+  },
+  {
+    "id": "T06",
+    "sender": "grants@award-office.invalid",
+    "subject": "Prize paperwork",
+    "body": "Exercise fragment: enter your bank details.",
+    "links": [],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Fraudulent grant office attempting to gather financial details."
+  },
+  {
+    "id": "T07",
+    "sender": "tutor@training.invalid",
+    "subject": "Urgent room closure",
+    "body": "Please wait in the lobby.",
+    "links": [],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Genuine timetable change."
+  },
+  {
+    "id": "T08",
+    "sender": "post@new-invite.invalid",
+    "subject": "Mail settings",
+    "body": "Exercise mentions a fraudulent approval page.",
+    "links": [
+      "https://mail-oauth.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "A fraudulent domain and a malicious approval destination in the simulation."
+  },
+  {
+    "id": "T09",
+    "sender": "finance@campus.invalid",
+    "subject": "Approval completed",
+    "body": "View the approved record in the campus portal.",
+    "links": [
+      "https://campus.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Routine approval recorded by finance."
+  },
+  {
+    "id": "T10",
+    "sender": "members@library.invalid",
+    "subject": "Renewal worksheet",
+    "body": "Exercise describes bogus membership instructions.",
+    "links": [
+      "https://renewal-form.invalid/notice"
+    ],
+    "attachments": [
+      "form.xlsm"
+    ],
+    "expected": "phishing",
+    "scenario_context": "Compromised mock sender with a fake page and an unexpected macro file."
+  },
+  {
+    "id": "T11",
+    "sender": "academy@partner-academy.invalid",
+    "subject": "Training handout",
+    "body": "Here is the exercise archive we agreed to share.",
+    "links": [],
+    "attachments": [
+      "training.zip"
+    ],
+    "expected": "legitimate",
+    "scenario_context": "Expected external archive from an invited partner."
+  },
+  {
+    "id": "T12",
+    "sender": "dispatch@order-note.invalid",
+    "subject": "Dispatch note",
+    "body": "Exercise describes a surprise dispatch file.",
+    "links": [],
+    "attachments": [
+      "order.zip"
+    ],
+    "expected": "phishing",
+    "scenario_context": "Fabricated parcel notice carrying a harmful file in the scenario."
+  },
+  {
+    "id": "T13",
+    "sender": "it@campus.invalid",
+    "subject": "Security training reminder",
+    "body": "Never send your password in an email.",
+    "links": [],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Genuine security reminder that quotes the risky behaviour to warn against it."
+  },
+  {
+    "id": "T14",
+    "sender": "enrol@campus.invalid",
+    "subject": "Portal update",
+    "body": "Exercise fragment: urgent. A link goes to an impersonation page.",
+    "links": [
+      "https://upgrade-check.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Compromised mock sender and a fake enrolment page."
+  },
+  {
+    "id": "T15",
+    "sender": "registrar@campus.invalid",
+    "subject": "Deadline changed",
+    "body": "Urgent update. The official schedule is on our campus portal.",
+    "links": [
+      "https://campus.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Genuine deadline change and official URL."
+  },
+  {
+    "id": "T16",
+    "sender": "manager@campus.invalid",
+    "subject": "Request for a call",
+    "body": "Exercise describes a fake manager asking for a private call.",
+    "links": [],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Impersonation through a simulated compromised mailbox with social pressure and no listed keywords."
+  },
+  {
+    "id": "T17",
+    "sender": "publisher@reading-list.invalid",
+    "subject": "New journal issue",
+    "body": "See the issue index at our publisher site.",
+    "links": [
+      "https://reading-list.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Legitimate publisher omitted from the simulation allow-list."
+  },
+  {
+    "id": "T18",
+    "sender": "membership@renewal-desk.invalid",
+    "subject": "Benefits renewal",
+    "body": "Exercise fragment: today only. The message requests a reply.",
+    "links": [],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Fraudulent benefits pretext. The initial message lures the recipient into a later exchange."
+  },
+  {
+    "id": "T19",
+    "sender": "sports@campus.invalid",
+    "subject": "Fixture update",
+    "body": "The court assignment is in the attachment.",
+    "links": [],
+    "attachments": [
+      "fixture.txt"
+    ],
+    "expected": "legitimate",
+    "scenario_context": "Confirmed campus sports fixture."
+  },
+  {
+    "id": "T20",
+    "sender": "legal@private-review.invalid",
+    "subject": "Contract review",
+    "body": "Exercise fragment: act now. The file was not requested.",
+    "links": [],
+    "attachments": [
+      "review.docm"
+    ],
+    "expected": "phishing",
+    "scenario_context": "Fraudulent contract lure with an unexpected macro file."
+  },
+  {
+    "id": "T21",
+    "sender": "events@campus.invalid",
+    "subject": "Conference link",
+    "body": "The campus office shares a verified partner registration page.",
+    "links": [
+      "https://forum-registration.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Legitimate partner-hosted registration posted by the internal events team."
+  },
+  {
+    "id": "T22",
+    "sender": "workshop@training.invalid",
+    "subject": "Session check-in",
+    "body": "Exercise describes a deceptive check-in page.",
+    "links": [
+      "https://checkin-guest.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Compromised mock mailbox pointing to a fraudulent external form."
+  },
+  {
+    "id": "T23",
+    "sender": "archive@library.invalid",
+    "subject": "Library migration",
+    "body": "Urgent service update. The official library notice is posted here.",
+    "links": [
+      "https://library.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Genuine notice about a service outage."
+  },
+  {
+    "id": "T24",
+    "sender": "hr@staff-card.invalid",
+    "subject": "Staff record review",
+    "body": "Exercise fragment: enter your password.",
+    "links": [],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Impersonated human resources department requesting a secret."
+  },
+  {
+    "id": "T25",
+    "sender": "finance@campus.invalid",
+    "subject": "Payment setup clinic",
+    "body": "Enter your bank details only in the secure campus portal after verifying the payment request.",
+    "links": [
+      "https://campus.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Genuine staff instruction pointing to its official service."
+  },
+  {
+    "id": "T26",
+    "sender": "service@payroll-review.invalid",
+    "subject": "Payroll notification",
+    "body": "Exercise describes an unapproved payroll page.",
+    "links": [
+      "https://payroll-review.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Fake payroll portal with a mismatched institutional domain."
+  },
+  {
+    "id": "T27",
+    "sender": "support@event-services.invalid",
+    "subject": "Approved attendance form",
+    "body": "Please provide your date of birth on the form documented at registration.",
+    "links": [],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Genuine external organiser confirming an authorised age check in this scenario."
+  },
+  {
+    "id": "T28",
+    "sender": "operator@training.invalid",
+    "subject": "Shared lesson update",
+    "body": "Exercise fragment: immediately. An unknown portal is referenced.",
+    "links": [
+      "https://lesson-media.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Compromised mock account sending a malicious external destination."
+  },
+  {
+    "id": "T29",
+    "sender": "instructor@training.invalid",
+    "subject": "Course activity",
+    "body": "The requested spreadsheet is available in the course portal.",
+    "links": [
+      "https://training.invalid/notice"
+    ],
+    "attachments": [
+      "practice.xlsx"
+    ],
+    "expected": "legitimate",
+    "scenario_context": "Genuine teaching material."
+  },
+  {
+    "id": "T30",
+    "sender": "billing@campus.invalid",
+    "subject": "Repayment review",
+    "body": "Exercise fragment: enter your bank details.",
+    "links": [],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Compromised mock campus account requesting banking data by reply."
+  },
+  {
+    "id": "T31",
+    "sender": "admin@campus.invalid",
+    "subject": "Signed form received",
+    "body": "The signed copy is attached.",
+    "links": [],
+    "attachments": [
+      "signed-form.pdf"
+    ],
+    "expected": "legitimate",
+    "scenario_context": "Expected document from campus administration."
+  },
+  {
+    "id": "T32",
+    "sender": "desk@service-workflow.invalid",
+    "subject": "Ticket closeout",
+    "body": "Exercise fragment: send your password.",
+    "links": [],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Impostor shopping for secrets in a supposed service ticket."
+  },
+  {
+    "id": "T33",
+    "sender": "visits@campus.invalid",
+    "subject": "Urgent visitor update",
+    "body": "Use the authorised off-site booking portal for today's change.",
+    "links": [
+      "https://visitor-schedule.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Actual off-site contractor portal. The detector sees an external link and urgency."
+  },
+  {
+    "id": "T34",
+    "sender": "hr@campus.invalid",
+    "subject": "Meeting attachment",
+    "body": "Exercise describes a forged meeting record.",
+    "links": [],
+    "attachments": [
+      "notes.zip"
+    ],
+    "expected": "phishing",
+    "scenario_context": "Compromised mock mailbox distributing a harmful file in the scenario."
+  },
+  {
+    "id": "T35",
+    "sender": "practice@training.invalid",
+    "subject": "Software workshop",
+    "body": "The instructor provided the requested practice bundle.",
+    "links": [],
+    "attachments": [
+      "lab-tools.zip"
+    ],
+    "expected": "legitimate",
+    "scenario_context": "A verified, expected archive for the software workshop."
+  },
+  {
+    "id": "T36",
+    "sender": "registry@forms-support.invalid",
+    "subject": "Registration correction",
+    "body": "Exercise fragment: send your student ID.",
+    "links": [],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Impersonated registry attempting to collect a student identifier."
+  }
+]

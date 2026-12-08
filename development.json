@@ -1,0 +1,140 @@
+[
+  {
+    "id": "D01",
+    "sender": "desk@verify-note.invalid",
+    "subject": "Account notice",
+    "body": "Exercise fragment: enter your password.",
+    "links": [
+      "https://verify-note.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Impersonated helpdesk requesting a secret."
+  },
+  {
+    "id": "D02",
+    "sender": "staff@campus.invalid",
+    "subject": "Welcome session",
+    "body": "Room details are on the course portal.",
+    "links": [
+      "https://campus.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Genuine internal announcement."
+  },
+  {
+    "id": "D03",
+    "sender": "forms@record-check.invalid",
+    "subject": "Records check",
+    "body": "Exercise fragment: send your student ID.",
+    "links": [],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Fraudulent records office trying to collect an identifier."
+  },
+  {
+    "id": "D04",
+    "sender": "coordinator@training.invalid",
+    "subject": "Urgent schedule change",
+    "body": "The workshop starts in room 4.",
+    "links": [],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Genuine room change announced before class."
+  },
+  {
+    "id": "D05",
+    "sender": "notice@course-mirror.invalid",
+    "subject": "Access review",
+    "body": "Exercise tells the recipient to open a fake portal.",
+    "links": [
+      "https://course-mirror.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Impersonated course portal."
+  },
+  {
+    "id": "D06",
+    "sender": "bulletin@partner-notices.invalid",
+    "subject": "Conference list",
+    "body": "This mailing list is operated by an invited partner.",
+    "links": [
+      "https://partner-notices.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Expected message from an organisation missing from the allow-list."
+  },
+  {
+    "id": "D07",
+    "sender": "shared@event-file.invalid",
+    "subject": "Event file",
+    "body": "Exercise describes a fabricated event notice.",
+    "links": [],
+    "attachments": [
+      "details.zip"
+    ],
+    "expected": "phishing",
+    "scenario_context": "Fabricated event with a harmful attachment in the scenario."
+  },
+  {
+    "id": "D08",
+    "sender": "admin@library.invalid",
+    "subject": "Reading pack",
+    "body": "The requested pack is attached.",
+    "links": [],
+    "attachments": [
+      "reading.zip"
+    ],
+    "expected": "legitimate",
+    "scenario_context": "Expected archive from the library."
+  },
+  {
+    "id": "D09",
+    "sender": "admin@campus.invalid",
+    "subject": "Profile check",
+    "body": "Exercise fragment: act now. The portal shown is fake.",
+    "links": [
+      "https://profile-form.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Compromised mock campus mailbox pointing to an impersonation page."
+  },
+  {
+    "id": "D10",
+    "sender": "officer@campus.invalid",
+    "subject": "Course enrolment",
+    "body": "For the existing records appointment, send your student ID.",
+    "links": [],
+    "attachments": [],
+    "expected": "legitimate",
+    "scenario_context": "Authorised internal records office using a known workflow."
+  },
+  {
+    "id": "D11",
+    "sender": "alerts@campus.invalid",
+    "subject": "Shared project",
+    "body": "Exercise summary: the displayed button points to a fake project page.",
+    "links": [
+      "https://project-forms.invalid/notice"
+    ],
+    "attachments": [],
+    "expected": "phishing",
+    "scenario_context": "Compromised mock account with no listed urgency terms."
+  },
+  {
+    "id": "D12",
+    "sender": "notices@training.invalid",
+    "subject": "Course receipt",
+    "body": "Your receipt is attached.",
+    "links": [],
+    "attachments": [
+      "receipt.pdf"
+    ],
+    "expected": "legitimate",
+    "scenario_context": "Genuine receipt requested by the recipient."
+  }
+]
